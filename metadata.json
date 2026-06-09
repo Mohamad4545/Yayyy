@@ -1,0 +1,6 @@
+{
+  "name": "HyperVisor VM",
+  "description": "Create, partition, install, and boot virtual machines from ISO disk images in an interactive hardware-simulated terminal console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
